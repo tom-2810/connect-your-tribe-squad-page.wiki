@@ -10,6 +10,8 @@ Met een for each loop kan ik meerdere members ophalen en in een template plaatse
 </div>
 ```
 
+En voor de GitHub link controleer ik of de opgehaalde link begint met https://github.com/ . Zo ja? Dan is de link compleet en kan ik deze meteen plaatsen in de DOM. Zo niet, dan voeg ik dit nog even toe. Hier ga ik er dus wel van uit dat de member minimaal een GitHub name heeft opgegeven.
+
 ```html
 <ul class="member-links">
    <% if (member.gitHubHandle) { %>
