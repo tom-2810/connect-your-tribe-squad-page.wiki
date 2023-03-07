@@ -1,4 +1,4 @@
-# Avatar
+# 🙃 Avatar
 
 Met een for each loop kan ik meerdere members ophalen en in een template plaatsen. Hierdoor hoef ik maar één keer de html structuur te maken en verder aanvullen met opgehaalde data. Als een member bepaalde data niet heeft zoals een profiel foto of website link vang ik dit af.
 
@@ -12,7 +12,7 @@ Met een for each loop kan ik meerdere members ophalen en in een template plaatse
 </div>
 ```
 
-# Linkjes
+# 🔗 Linkjes
 
 En voor de GitHub link controleer ik of de opgehaalde link begint met `https://github.com/`. Zo ja? Dan is de link compleet en kan ik deze meteen plaatsen in de DOM. Zo niet, dan voeg ik dit nog even toe. Hier ga ik er dus wel van uit dat de member minimaal een GitHub name heeft opgegeven.
 
@@ -37,7 +37,7 @@ En voor de GitHub link controleer ik of de opgehaalde link begint met `https://g
    <% } %>
 </ul>
 
-# Squadpage navigatie
+# 🫂 Squadpage navigatie
 
 ```html 
 <ol class="squad-links">
@@ -53,7 +53,7 @@ En voor de GitHub link controleer ik of de opgehaalde link begint met `https://g
         </ol>
 ```
 
-# Sorteren
+# 🔦 Sorteren
 
 ```html 
 <div class="sorting">
