@@ -31,11 +31,10 @@ Formule 1 geïnspireerd ontwerp.
 
 Vergelijkbare ontwerpen. Vooral probeersels.
 
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555269-712f042e-4fa4-4ae8-8b05-9e7967dfb054.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555423-4c109b7a-474b-4914-b361-6e2ee8b88c2b.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555503-c1985be5-777e-4752-8b26-f966f2261556.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555574-7f96c10e-b930-4827-b5d0-f79daaf050d7.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555689-2ffd3e04-d06c-4b09-9d3f-ebfdff46be99.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555758-63d07a2f-6824-4c53-8574-5bb94e1fe1a0.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555841-29fb4ed6-bebb-495b-aec0-036999480bd4.png">
-<img width="400" src="https://user-images.githubusercontent.com/112861614/223555976-20488817-c616-43d9-8b91-2766bcbdaad6.png">
+<img width="500" src="https://user-images.githubusercontent.com/112861614/223555269-712f042e-4fa4-4ae8-8b05-9e7967dfb054.png">
+<img width="500" src="https://user-images.githubusercontent.com/112861614/223555423-4c109b7a-474b-4914-b361-6e2ee8b88c2b.png">
+<img width="500" src="https://user-images.githubusercontent.com/112861614/223555574-7f96c10e-b930-4827-b5d0-f79daaf050d7.png">
+<img width="500" src="https://user-images.githubusercontent.com/112861614/223555689-2ffd3e04-d06c-4b09-9d3f-ebfdff46be99.png">
+<img width="500" src="https://user-images.githubusercontent.com/112861614/223555758-63d07a2f-6824-4c53-8574-5bb94e1fe1a0.png">
+<img width="500" src="https://user-images.githubusercontent.com/112861614/223555841-29fb4ed6-bebb-495b-aec0-036999480bd4.png">
+<img width="700" src="https://user-images.githubusercontent.com/112861614/223555976-20488817-c616-43d9-8b91-2766bcbdaad6.png">
