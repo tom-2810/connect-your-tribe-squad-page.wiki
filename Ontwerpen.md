@@ -1,4 +1,4 @@
-Met het divergeren en convergeren in gedachte heb ik veel verschillende ontwerpen gemaakt in Figma. Een aantal compleet verschillende en andere steeds kleine verfijningen. Ik merkte dat ik steeds minder informatie wilde tonen op een member kaartje. Informatie zoals de bio kunnen waardes zijn, die enorm van elkaar kunnen verschillen per member. Om toch een consistent ontwerp te realiseren, heb ik opgegeven content vooral visueel verwerkt, dus niet zozeer tekstueel.
+Met het divergeren en convergeren in gedachte heb ik veel verschillende ontwerpen gemaakt in Figma. Een aantal compleet verschillende en andere steeds kleine verfijningen. Dit is vooral terug te zien in de [Figma ontwerpen](https://github.com/tom-2810/connect-your-tribe-squad-page/wiki/Ontwerpen/#Figma-ontwerpen). Ik merkte dat ik steeds minder informatie wilde tonen op een member kaartje. Informatie zoals de bio kunnen waardes zijn, die enorm van elkaar kunnen verschillen per member. Om toch een consistent ontwerp te realiseren, heb ik opgegeven content vooral visueel verwerkt, dus niet zozeer tekstueel.
 
 # Ideeëngeneratie
 
