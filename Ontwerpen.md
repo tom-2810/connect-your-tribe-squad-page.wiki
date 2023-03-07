@@ -37,4 +37,6 @@ Vergelijkbare ontwerpen. Vooral probeersels.
 <img width="500" src="https://user-images.githubusercontent.com/112861614/223555689-2ffd3e04-d06c-4b09-9d3f-ebfdff46be99.png">
 <img width="500" src="https://user-images.githubusercontent.com/112861614/223555758-63d07a2f-6824-4c53-8574-5bb94e1fe1a0.png">
 <img width="500" src="https://user-images.githubusercontent.com/112861614/223555841-29fb4ed6-bebb-495b-aec0-036999480bd4.png">
+
+Eindontwerp. Minimalistisch, consistent en persoonlijk door middel van de favoriete kleur backdrop.
 <img width="700" src="https://user-images.githubusercontent.com/112861614/223555976-20488817-c616-43d9-8b91-2766bcbdaad6.png">
