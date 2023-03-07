@@ -51,7 +51,7 @@ En voor de GitHub link controleer ik of de opgehaalde link begint met `https://g
             <li <% if (squad.name==='Squat C' ) { %> class="active-squad"<% } %> >
                     <a href="/?squad=squat-c-2022">Squat C</a>
             </li>
-        </ol>
+</ol>
 ```
 
 # 🔦 Sorteren
