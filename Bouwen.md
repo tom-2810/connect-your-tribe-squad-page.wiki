@@ -36,6 +36,7 @@ En voor de GitHub link controleer ik of de opgehaalde link begint met `https://g
          src="/images/svg/website.svg" alt=""></a></li>
    <% } %>
 </ul>
+```
 
 # 🫂 Squadpage navigatie
 
