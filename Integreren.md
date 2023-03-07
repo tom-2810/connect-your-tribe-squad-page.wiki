@@ -10,6 +10,7 @@ Later hebben we één squadpage gekozen binnen ons groepje welke die van Ralph i
 
 Zo ben ik overduidelijk veel langer dan Shaq. Hier het bewijs:
 
+![image](https://user-images.githubusercontent.com/112861614/223562381-2f6d83f5-f273-434a-b259-9e4f07bbc03c.png)
 ![image](https://user-images.githubusercontent.com/112861614/223561487-9955662b-2f92-4a50-b9f3-5a3f2634d50a.png)
 
 Ik heb gewerkt binnen een team van vier. Eerst hebben we los van elkaar squad pages gemaakt. Tijdens dit proces heb ik regelmatig met anderen meegedacht en met kleine onderdeeltjes geholpen. Zo heb ik geholpen met de squad navigatie bij Gijs en Ralph, welke we ook voor de groep squad page [https://tough-slug-skirt.cyclic.app/](https://tough-slug-skirt.cyclic.app/)  hebben toegepast. Daarnaast heb ik mijn sorteer functie verwerkt op diezelfde website. Ralph wilde deze stylen en nu is het een geheel geworden. Dit ging ondanks het korte tijdsbestek best makkelijk, aangezien we een duidelijk taakverdelingen hadden gemaakt. Eerst hebben we besloten welke functies/onderdelen we tof vonden en deze direct in de main branch samengevoegd.
